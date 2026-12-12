@@ -1,0 +1,190 @@
+
+{
+  "currency": "KSh",
+  "taxRate": 0.16,
+  "taxableTypes": [],
+  "discounts": {
+    "FRESH10": 0.1
+  },
+  "payUrl": "/api/mpesa/stk",
+  "cashierModel": "",
+  "imageBase": "images/",
+  "pbr": {},
+  "layout": {
+    "left": [
+      "Citrus & melons",
+      "Tropical fruit",
+      "Berries & grapes",
+      "Orchard & stone fruit"
+    ],
+    "right": [
+      "Leafy greens",
+      "Salad & fruiting veg",
+      "Onions, garlic & herbs",
+      "Brassicas & more"
+    ],
+    "centre": [
+      "Cassava, arrowroots & waru",
+      "Carrots, pumpkin & more",
+      "Cereals & grains",
+      "Beans & pulses"
+    ]
+  },
+  "categories": {
+    "Citrus & melons": {
+      "type": "fruit",
+      "items": [
+        ["🍊", "Oranges", 150, "kg", "images/oranges.jpg"],
+        ["🍊", "Tangerines", 200, "kg", "images/tangerines.jpg"],
+        ["🍋", "Lemons", 200, "kg", "images/lemons.jpg"],
+        ["🍉", "Watermelon", 250, "each", "images/watermelon.jpg"],
+        ["🍈", "Melon", 180, "each", "images/melon.jpg"]
+      ]
+    },
+    "Tropical fruit": {
+      "type": "fruit",
+      "items": [
+        ["🍌", "Bananas", 120, "kg", "images/bananas.jpg"],
+        ["🍍", "Pineapple", 150, "each", "images/pineapple.jpg"],
+        ["🥭", "Mango", 40, "each", "images/mango.jpg"],
+        ["🟠", "Pawpaw", 120, "each", "images/pawpaw.jpg"],
+        ["🥑", "Avocado", 30, "each", "images/avocado.jpg"],
+        ["🥥", "Coconut", 100, "each", "images/coconut.jpg"],
+        ["🟣", "Passion fruit", 20, "each", "images/passion_fruit.jpg"]
+      ]
+    },
+    "Berries & grapes": {
+      "type": "fruit",
+      "items": [
+        ["🍓", "Strawberries", 350, "punnet", "images/strawberries.jpg"],
+        ["🍇", "Grapes", 400, "kg", "images/grapes.jpg"],
+        ["🫐", "Blueberries", 450, "punnet", "images/blueberries.jpg"],
+        ["🍒", "Cherries", 650, "kg", "images/cherries.jpg"],
+        ["🍅", "Tree tomatoes", 200, "kg", "images/tree_tomatoes.jpg"]
+      ]
+    },
+    "Orchard & stone fruit": {
+      "type": "fruit",
+      "items": [
+        ["🍎", "Red apples", 280, "kg", "images/red_apples.jpg"],
+        ["🍏", "Green apples", 290, "kg", "images/green_apples.jpg"],
+        ["🍐", "Pears", 250, "kg", "images/pears.jpg"],
+        ["🍑", "Peaches", 310, "kg", "images/peaches.jpg"],
+        ["🟣", "Plums", 300, "kg", "images/plums.jpg"],
+        ["🥝", "Kiwi", 40, "each", "images/kiwi.jpg"]
+      ]
+    },
+    "Leafy greens": {
+      "type": "veg",
+      "items": [
+        ["🥬", "Sukuma wiki", 20, "bunch", "images/sukuma.jpg"],
+        ["🥬", "Spinach", 30, "bunch", "images/spinach.jpg"],
+        ["🥬", "Managu", 40, "bunch", "images/managu.jpg"],
+        ["🥬", "Terere", 30, "bunch", "images/terere.jpg"],
+        ["🥬", "Kunde leaves", 30, "bunch", "images/kunde.jpg"],
+        ["🥬", "Cabbage", 80, "each", "images/cabbage.jpg"],
+        ["🥗", "Lettuce", 60, "each", "images/lettuce.jpg"]
+      ]
+    },
+    "Salad & fruiting veg": {
+      "type": "veg",
+      "items": [
+        ["🍅", "Tomatoes", 120, "kg", "images/tomatoes.jpg"],
+        ["🥒", "Cucumber", 40, "each", "images/cucumber.jpg"],
+        ["🫑", "Capsicum", 270, "kg", "images/capsicum.jpg"],
+        ["🍆", "Aubergine", 80, "each", "images/aubergine.jpg"],
+        ["🥒", "Courgettes", 150, "kg", "images/courgettes.jpg"],
+        ["🌽", "Sweetcorn", 40, "each", "images/sweetcorn.jpg"]
+      ]
+    },
+    "Onions, garlic & herbs": {
+      "type": "veg",
+      "items": [
+        ["🧅", "Onions", 110, "kg", "images/onions.jpg"],
+        ["🧅", "Spring onions", 20, "bunch", "images/spring_onions.jpg"],
+        ["🧄", "Garlic", 60, "each", "images/garlic.jpg"],
+        ["🌿", "Ginger", 400, "kg", "images/ginger.jpg"],
+        ["🌿", "Dhania (coriander)", 20, "bunch", "images/dhania.jpg"],
+        ["🌶️", "Chillies", 500, "kg", "images/chillies.jpg"]
+      ]
+    },
+    "Brassicas & more": {
+      "type": "veg",
+      "items": [
+        ["🥦", "Broccoli", 140, "each", "images/broccoli.jpg"],
+        ["🥦", "Cauliflower", 150, "each", "images/cauliflower.jpg"],
+        ["🟢", "Garden peas", 300, "kg", "images/garden_peas.jpg"],
+        ["🌿", "French beans", 180, "kg", "images/french_beans.jpg"],
+        ["🍄", "Mushrooms", 400, "kg", "images/mushrooms.jpg"],
+        ["🌿", "Okra", 200, "kg", "images/okra.jpg"]
+      ]
+    },
+    "Cassava, arrowroots & waru": {
+      "type": "root",
+      "items": [
+        ["🌰", "Cassava (muhogo)", 80, "kg", "images/cassava.jpg"],
+        ["🟤", "Arrowroots (nduma)", 150, "kg", "images/arrowroots.jpg"],
+        ["🥔", "Waru (potatoes)", 80, "kg", "images/potatoes.jpg"],
+        ["🍠", "Sweet potatoes", 100, "kg", "images/sweet_potatoes.jpg"]
+      ]
+    },
+    "Carrots, pumpkin & more": {
+      "type": "root",
+      "items": [
+        ["🥕", "Carrots", 90, "kg", "images/carrots.jpg"],
+        ["🎃", "Pumpkin", 100, "each", "images/pumpkin.jpg"],
+        ["🎃", "Butternut", 150, "each", "images/butternut.jpg"],
+        ["🟣", "Beetroot", 120, "kg", "images/beetroot.jpg"]
+      ]
+    },
+    "Cereals & grains": {
+      "type": "cereal",
+      "items": [
+        ["🌽", "Maize (dry)", 90, "kg", "images/dry_maize.jpg"],
+        ["🍚", "Rice", 250, "kg", "images/rice.jpg"],
+        ["🌾", "Millet (wimbi)", 200, "kg", "images/millet.jpg"],
+        ["🌾", "Sorghum", 180, "kg", "images/sorghum.jpg"],
+        ["🌾", "Wheat", 150, "kg", "images/wheat.jpg"]
+      ]
+    },
+    "Beans & pulses": {
+      "type": "cereal",
+      "items": [
+        ["🟤", "Beans (rosecoco)", 200, "kg", "images/rosecoco_beans.jpg"],
+        ["🟢", "Ndengu (green grams)", 220, "kg", "images/ndengu.jpg"],
+        ["⚫", "Njahi (black beans)", 230, "kg", "images/njahi.jpg"],
+        ["⚪", "Cowpeas (kunde)", 210, "kg", "images/cowpeas.jpg"],
+        ["🟡", "Pigeon peas (mbaazi)", 240, "kg", "images/pigeon_peas.jpg"],
+        ["🟤", "Githeri mix", 150, "kg", "images/githeri_mix.jpg"]
+      ]
+    },
+    "Fresh today": {
+      "type": "fruit",
+      "items": [
+        ["🥬", "Fresh sukuma wiki", 15, "bunch", "images/fresh_sukuma.jpg", "veg"],
+        ["🥭", "Sweet mangoes", 30, "each", "images/sweet_mangoes.jpg", "fruit"],
+        ["🌰", "Fresh cassava", 70, "kg", "images/fresh_cassava.jpg", "root"],
+        ["🟢", "New-season ndengu", 200, "kg", "images/new_ndengu.jpg", "cereal"]
+      ]
+    },
+    "Flour & milled grains": {
+      "type": "cereal",
+      "items": [
+        ["🌽", "Soko maize flour 2kg", 160, "pack", "images/soko_maize_flour.jpg"],
+        ["🌽", "Mama 210 maize flour 2kg", 175, "pack", "images/mama_210_maize_flour.jpg"],
+        ["🌽", "Kidole maize flour 2kg", 165, "pack", "images/kidole_maize_flour.jpg"],
+        ["🌽", "Jogoo maize flour 2kg", 170, "pack", "images/jogoo_maize_flour.jpg"],
+        ["🌾", "Soko wheat flour 2kg", 232, "pack", "images/soko_wheat_flour.jpg"],
+        ["🌾", "Mama 210 wheat flour 2kg", 228, "pack", "images/mama_210_wheat_flour.jpg"],
+        ["🌾", "Kidole wheat flour 2kg", 225, "pack", "images/kidole_wheat_flour.jpg"],
+        ["🌾", "Exe wheat flour 2kg", 230, "pack", "images/exe_wheat_flour.jpg"],
+        ["🌾", "Ajab wheat flour 2kg", 235, "pack", "images/ajab_wheat_flour.jpg"],
+        ["🌾", "Millet flour 1kg", 150, "pack", "images/millet_flour.jpg"],
+        ["🌾", "Sorghum flour 1kg", 140, "pack", "images/sorghum_flour.jpg"],
+        ["🌰", "Cassava flour 1kg", 130, "pack", "images/cassava_flour.jpg"]
+      ]
+    }
+  },
+  "whatsapp": "254756201253",
+  "statusUrl": ""
+}
