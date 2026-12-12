@@ -34,7 +34,7 @@
     "Citrus & melons": {
       "type": "fruit",
       "items": [
-        ["🍊", "Oranges", 150, "kg", "images/oranges.jpg"],
+        ["🍊", "Oranges", 150, "kg", "Images/oranges.jpeg"],
         ["🍊", "Tangerines", 200, "kg", "images/tangerines.jpg"],
         ["🍋", "Lemons", 200, "kg", "images/lemons.jpg"],
         ["🍉", "Watermelon", 250, "each", "images/watermelon.jpg"],
