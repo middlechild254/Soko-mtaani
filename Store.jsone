@@ -1,0 +1,612 @@
+{
+ "currency": "KSh",
+ "taxRate": 0.16,
+ "taxableTypes": [],
+ "discounts": {
+  "FRESH10": 0.1
+ },
+ "payUrl": "/api/mpesa/stk",
+ "cashierModel": "",
+ "imageBase": "images/",
+ "pbr": {},
+ "layout": {
+  "left": [
+   "Citrus & melons",
+   "Tropical fruit",
+   "Berries & grapes",
+   "Orchard & stone fruit"
+  ],
+  "right": [
+   "Leafy greens",
+   "Salad & fruiting veg",
+   "Onions, garlic & herbs",
+   "Brassicas & more"
+  ],
+  "centre": [
+   "Cassava, arrowroots & waru",
+   "Carrots, pumpkin & more",
+   "Cereals & grains",
+   "Beans & pulses"
+  ]
+ },
+ "categories": {
+  "Citrus & melons": {
+   "type": "fruit",
+   "items": [
+    [
+     "🍊",
+     "Oranges",
+     150,
+     "kg"
+    ],
+    [
+     "🍊",
+     "Tangerines",
+     200,
+     "kg"
+    ],
+    [
+     "🍋",
+     "Lemons",
+     200,
+     "kg"
+    ],
+    [
+     "🍉",
+     "Watermelon",
+     250,
+     "each"
+    ],
+    [
+     "🍈",
+     "Melon",
+     180,
+     "each"
+    ]
+   ]
+  },
+  "Tropical fruit": {
+   "type": "fruit",
+   "items": [
+    [
+     "🍌",
+     "Bananas",
+     120,
+     "kg"
+    ],
+    [
+     "🍍",
+     "Pineapple",
+     150,
+     "each"
+    ],
+    [
+     "🥭",
+     "Mango",
+     40,
+     "each"
+    ],
+    [
+     "🟠",
+     "Pawpaw",
+     120,
+     "each"
+    ],
+    [
+     "🥑",
+     "Avocado",
+     30,
+     "each"
+    ],
+    [
+     "🥥",
+     "Coconut",
+     100,
+     "each"
+    ],
+    [
+     "🟣",
+     "Passion fruit",
+     20,
+     "each"
+    ]
+   ]
+  },
+  "Berries & grapes": {
+   "type": "fruit",
+   "items": [
+    [
+     "🍓",
+     "Strawberries",
+     350,
+     "punnet"
+    ],
+    [
+     "🍇",
+     "Grapes",
+     400,
+     "kg"
+    ],
+    [
+     "🫐",
+     "Blueberries",
+     450,
+     "punnet"
+    ],
+    [
+     "🍒",
+     "Cherries",
+     650,
+     "kg"
+    ],
+    [
+     "🍅",
+     "Tree tomatoes",
+     200,
+     "kg"
+    ]
+   ]
+  },
+  "Orchard & stone fruit": {
+   "type": "fruit",
+   "items": [
+    [
+     "🍎",
+     "Red apples",
+     280,
+     "kg"
+    ],
+    [
+     "🍏",
+     "Green apples",
+     290,
+     "kg"
+    ],
+    [
+     "🍐",
+     "Pears",
+     250,
+     "kg"
+    ],
+    [
+     "🍑",
+     "Peaches",
+     310,
+     "kg"
+    ],
+    [
+     "🟣",
+     "Plums",
+     300,
+     "kg"
+    ],
+    [
+     "🥝",
+     "Kiwi",
+     40,
+     "each"
+    ]
+   ]
+  },
+  "Leafy greens": {
+   "type": "veg",
+   "items": [
+    [
+     "🥬",
+     "Sukuma wiki",
+     20,
+     "bunch"
+    ],
+    [
+     "🥬",
+     "Spinach",
+     30,
+     "bunch"
+    ],
+    [
+     "🥬",
+     "Managu",
+     40,
+     "bunch"
+    ],
+    [
+     "🥬",
+     "Terere",
+     30,
+     "bunch"
+    ],
+    [
+     "🥬",
+     "Kunde leaves",
+     30,
+     "bunch"
+    ],
+    [
+     "🥬",
+     "Cabbage",
+     80,
+     "each"
+    ],
+    [
+     "🥗",
+     "Lettuce",
+     60,
+     "each"
+    ]
+   ]
+  },
+  "Salad & fruiting veg": {
+   "type": "veg",
+   "items": [
+    [
+     "🍅",
+     "Tomatoes",
+     120,
+     "kg"
+    ],
+    [
+     "🥒",
+     "Cucumber",
+     40,
+     "each"
+    ],
+    [
+     "🫑",
+     "Capsicum",
+     270,
+     "kg"
+    ],
+    [
+     "🍆",
+     "Aubergine",
+     80,
+     "each"
+    ],
+    [
+     "🥒",
+     "Courgettes",
+     150,
+     "kg"
+    ],
+    [
+     "🌽",
+     "Sweetcorn",
+     40,
+     "each"
+    ]
+   ]
+  },
+  "Onions, garlic & herbs": {
+   "type": "veg",
+   "items": [
+    [
+     "🧅",
+     "Onions",
+     110,
+     "kg"
+    ],
+    [
+     "🧅",
+     "Spring onions",
+     20,
+     "bunch"
+    ],
+    [
+     "🧄",
+     "Garlic",
+     60,
+     "each"
+    ],
+    [
+     "🌿",
+     "Ginger",
+     400,
+     "kg"
+    ],
+    [
+     "🌿",
+     "Dhania (coriander)",
+     20,
+     "bunch"
+    ],
+    [
+     "🌶️",
+     "Chillies",
+     500,
+     "kg"
+    ]
+   ]
+  },
+  "Brassicas & more": {
+   "type": "veg",
+   "items": [
+    [
+     "🥦",
+     "Broccoli",
+     140,
+     "each"
+    ],
+    [
+     "🥦",
+     "Cauliflower",
+     150,
+     "each"
+    ],
+    [
+     "🟢",
+     "Garden peas",
+     300,
+     "kg"
+    ],
+    [
+     "🌿",
+     "French beans",
+     180,
+     "kg"
+    ],
+    [
+     "🍄",
+     "Mushrooms",
+     400,
+     "kg"
+    ],
+    [
+     "🌿",
+     "Okra",
+     200,
+     "kg"
+    ]
+   ]
+  },
+  "Cassava, arrowroots & waru": {
+   "type": "root",
+   "items": [
+    [
+     "🌰",
+     "Cassava (muhogo)",
+     80,
+     "kg"
+    ],
+    [
+     "🟤",
+     "Arrowroots (nduma)",
+     150,
+     "kg"
+    ],
+    [
+     "🥔",
+     "Waru (potatoes)",
+     80,
+     "kg"
+    ],
+    [
+     "🍠",
+     "Sweet potatoes",
+     100,
+     "kg"
+    ]
+   ]
+  },
+  "Carrots, pumpkin & more": {
+   "type": "root",
+   "items": [
+    [
+     "🥕",
+     "Carrots",
+     90,
+     "kg"
+    ],
+    [
+     "🎃",
+     "Pumpkin",
+     100,
+     "each"
+    ],
+    [
+     "🎃",
+     "Butternut",
+     150,
+     "each"
+    ],
+    [
+     "🟣",
+     "Beetroot",
+     120,
+     "kg"
+    ]
+   ]
+  },
+  "Cereals & grains": {
+   "type": "cereal",
+   "items": [
+    [
+     "🌽",
+     "Maize (dry)",
+     90,
+     "kg"
+    ],
+    [
+     "🍚",
+     "Rice",
+     250,
+     "kg"
+    ],
+    [
+     "🌾",
+     "Millet (wimbi)",
+     200,
+     "kg"
+    ],
+    [
+     "🌾",
+     "Sorghum",
+     180,
+     "kg"
+    ],
+    [
+     "🌾",
+     "Wheat",
+     150,
+     "kg"
+    ]
+   ]
+  },
+  "Beans & pulses": {
+   "type": "cereal",
+   "items": [
+    [
+     "🟤",
+     "Beans (rosecoco)",
+     200,
+     "kg"
+    ],
+    [
+     "🟢",
+     "Ndengu (green grams)",
+     220,
+     "kg"
+    ],
+    [
+     "⚫",
+     "Njahi (black beans)",
+     230,
+     "kg"
+    ],
+    [
+     "⚪",
+     "Cowpeas (kunde)",
+     210,
+     "kg"
+    ],
+    [
+     "🟡",
+     "Pigeon peas (mbaazi)",
+     240,
+     "kg"
+    ],
+    [
+     "🟤",
+     "Githeri mix",
+     150,
+     "kg"
+    ]
+   ]
+  },
+  "Fresh today": {
+   "type": "fruit",
+   "items": [
+    [
+     "🥬",
+     "Fresh sukuma wiki",
+     15,
+     "bunch",
+     null,
+     "veg"
+    ],
+    [
+     "🥭",
+     "Sweet mangoes",
+     30,
+     "each",
+     null,
+     "fruit"
+    ],
+    [
+     "🌰",
+     "Fresh cassava",
+     70,
+     "kg",
+     null,
+     "root"
+    ],
+    [
+     "🟢",
+     "New-season ndengu",
+     200,
+     "kg",
+     null,
+     "cereal"
+    ]
+   ]
+  },
+  "Flour & milled grains": {
+   "type": "cereal",
+   "items": [
+    [
+     "🌽",
+     "Soko maize flour 2kg",
+     160,
+     "pack"
+    ],
+    [
+     "🌽",
+     "Mama 210 maize flour 2kg",
+     175,
+     "pack"
+    ],
+    [
+     "🌽",
+     "Kidole maize flour 2kg",
+     165,
+     "pack"
+    ],
+    [
+     "🌽",
+     "Jogoo maize flour 2kg",
+     170,
+     "pack"
+    ],
+    [
+     "🌾",
+     "Soko wheat flour 2kg",
+     232,
+     "pack"
+    ],
+    [
+     "🌾",
+     "Mama 210 wheat flour 2kg",
+     228,
+     "pack"
+    ],
+    [
+     "🌾",
+     "Kidole wheat flour 2kg",
+     225,
+     "pack"
+    ],
+    [
+     "🌾",
+     "Exe wheat flour 2kg",
+     230,
+     "pack"
+    ],
+    [
+     "🌾",
+     "Ajab wheat flour 2kg",
+     235,
+     "pack"
+    ],
+    [
+     "🌾",
+     "Millet flour 1kg",
+     150,
+     "pack"
+    ],
+    [
+     "🌾",
+     "Sorghum flour 1kg",
+     140,
+     "pack"
+    ],
+    [
+     "🌰",
+     "Cassava flour 1kg",
+     130,
+     "pack"
+    ]
+   ]
+  }
+ },
+ "whatsapp": "254756201253",
+ "statusUrl": ""
+}
